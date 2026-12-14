@@ -1,306 +1,192 @@
 {
-  "updated_at": "2026-12-13T01:17:14.855940Z",
+  "updated_at": "2026-12-14T01:05:09.073651Z",
   "count": 30,
   "queue": [
     {
-      "photo_guid": "6EC54BEE-CEC8-4A7E-8046-F2B85F9266A7",
-      "batch_guid": "090B4406-BD15-414B-85F6-9A2FB3D8AFBF",
-      "batch_date_created": "2026-10-18T01:24:38Z",
-      "date_created": "2026-10-17T11:12:03Z",
+      "photo_guid": "89FAE596-18F1-489A-B184-66D0E7C417E5",
+      "batch_guid": "EB907A14-5835-4265-AB38-21C9732144C6",
+      "batch_date_created": "2026-09-13T20:24:49Z",
+      "date_created": "2026-09-13T12:07:49Z",
       "caption": "",
-      "width": "2305",
-      "height": "1537",
-      "best_derivative": {
-        "key": "2305",
-        "checksum": "012233509ba109ecb278ec8fe0545db85f7e3f0f62",
-        "width": 2305,
-        "height": 1537,
-        "file_size": 862216
-      },
-      "partition": "123",
-      "status": "pending",
-      "archive_bucket": "recent"
-    },
-    {
-      "photo_guid": "17B7F6AC-8523-49F6-9F9B-285B7490F3FC",
-      "batch_guid": "8718FFF8-010D-4CC3-A33A-6A62F1E1851D",
-      "batch_date_created": "2026-04-04T21:15:03Z",
-      "date_created": "2026-04-04T13:30:07Z",
-      "caption": "",
-      "width": "2305",
-      "height": "1537",
-      "best_derivative": {
-        "key": "2305",
-        "checksum": "0160fb560663029daa36b8e79e45accc4025b211ef",
-        "width": 2305,
-        "height": 1537,
-        "file_size": 486265
-      },
-      "partition": "123",
-      "status": "pending",
-      "archive_bucket": "recent"
-    },
-    {
-      "photo_guid": "F18F57CE-A4CB-47B9-9120-B3C2CF25BEB2",
-      "batch_guid": "8718FFF8-010D-4CC3-A33A-6A62F1E1851D",
-      "batch_date_created": "2026-04-04T21:15:03Z",
-      "date_created": "2026-04-04T11:31:22Z",
-      "caption": "",
-      "width": "2305",
-      "height": "1537",
-      "best_derivative": {
-        "key": "2305",
-        "checksum": "01484a168b6e39e3d02b85720ffe2cbae4ec2a4087",
-        "width": 2305,
-        "height": 1537,
-        "file_size": 929473
-      },
-      "partition": "123",
-      "status": "pending",
-      "archive_bucket": "recent"
-    },
-    {
-      "photo_guid": "F850C012-3660-4B7A-8B7E-8A2017842B43",
-      "batch_guid": "090B4406-BD15-414B-85F6-9A2FB3D8AFBF",
-      "batch_date_created": "2026-10-18T01:24:38Z",
-      "date_created": "2026-10-17T12:56:53Z",
-      "caption": "",
-      "width": "2305",
-      "height": "1537",
-      "best_derivative": {
-        "key": "2305",
-        "checksum": "01e94bdc0a1161524c007583cc058633f16269acb5",
-        "width": 2305,
-        "height": 1537,
-        "file_size": 890749
-      },
-      "partition": "123",
-      "status": "pending",
-      "archive_bucket": "recent"
-    },
-    {
-      "photo_guid": "6D1BE85D-1CE1-49E5-BA88-28D8BAB382B6",
-      "batch_guid": "090B4406-BD15-414B-85F6-9A2FB3D8AFBF",
-      "batch_date_created": "2026-10-18T01:24:38Z",
-      "date_created": "2026-10-17T10:56:41Z",
-      "caption": "",
-      "width": "2305",
-      "height": "1537",
-      "best_derivative": {
-        "key": "2305",
-        "checksum": "014ad2316da1c8310617e0c1c6718858d077c788e4",
-        "width": 2305,
-        "height": 1537,
-        "file_size": 993886
-      },
-      "partition": "123",
-      "status": "pending",
-      "archive_bucket": "recent"
-    },
-    {
-      "photo_guid": "791A4EE9-D083-4D45-8149-C43F6A1ECD55",
-      "batch_guid": "090B4406-BD15-414B-85F6-9A2FB3D8AFBF",
-      "batch_date_created": "2026-10-18T01:24:38Z",
-      "date_created": "2026-10-17T12:46:01Z",
-      "caption": "",
-      "width": "1537",
-      "height": "2305",
-      "best_derivative": {
-        "key": "2305",
-        "checksum": "0194478e49052db697ac615455e4eab54999e5b766",
-        "width": 1537,
-        "height": 2305,
-        "file_size": 855851
-      },
-      "partition": "123",
-      "status": "pending",
-      "archive_bucket": "recent"
-    },
-    {
-      "photo_guid": "E5F9BD4D-F781-44F6-A755-A4D477171C99",
-      "batch_guid": "090B4406-BD15-414B-85F6-9A2FB3D8AFBF",
-      "batch_date_created": "2026-10-18T01:24:38Z",
-      "date_created": "2026-10-17T12:40:10Z",
-      "caption": "",
-      "width": "1537",
-      "height": "2305",
-      "best_derivative": {
-        "key": "2305",
-        "checksum": "010c6165b834bef73d9093050777a0cdbc9dd1725b",
-        "width": 1537,
-        "height": 2305,
-        "file_size": 947501
-      },
-      "partition": "123",
-      "status": "pending",
-      "archive_bucket": "recent"
-    },
-    {
-      "photo_guid": "04324F37-1F8B-462D-A347-019D4C157569",
-      "batch_guid": "F0F5679F-848D-4AAA-B53F-A084D2147F1A",
-      "batch_date_created": "2026-09-26T23:41:51Z",
-      "date_created": "2026-09-26T14:30:34Z",
-      "caption": "",
-      "width": "2305",
-      "height": "1537",
-      "best_derivative": {
-        "key": "2305",
-        "checksum": "010bb0dcdacc72b3e47f7fe19082547e0f6b91cade",
-        "width": 2305,
-        "height": 1537,
-        "file_size": 1431005
-      },
-      "partition": "123",
-      "status": "pending",
-      "archive_bucket": "recent"
-    },
-    {
-      "photo_guid": "774F4EF6-D08E-445B-B5F8-B57BAC1D4683",
-      "batch_guid": "4FC82277-B512-4BF6-81BD-7B7BC400D038",
-      "batch_date_created": "2026-05-30T23:30:09Z",
-      "date_created": "2026-05-28T16:41:16Z",
-      "caption": "",
-      "width": "2305",
-      "height": "1537",
-      "best_derivative": {
-        "key": "2305",
-        "checksum": "015fdcaa457648543e19ebb61580539671feef4901",
-        "width": 2305,
-        "height": 1537,
-        "file_size": 706609
-      },
-      "partition": "123",
-      "status": "pending",
-      "archive_bucket": "recent"
-    },
-    {
-      "photo_guid": "30A4B77B-18EC-4126-98AC-461E451B9C0D",
-      "batch_guid": "090B4406-BD15-414B-85F6-9A2FB3D8AFBF",
-      "batch_date_created": "2026-10-18T01:24:38Z",
-      "date_created": "2026-10-17T11:15:42Z",
-      "caption": "",
-      "width": "2305",
-      "height": "1537",
-      "best_derivative": {
-        "key": "2305",
-        "checksum": "0195f8311e3ad46c9fbfc19067874c5dc1c2755d13",
-        "width": 2305,
-        "height": 1537,
-        "file_size": 502317
-      },
-      "partition": "123",
-      "status": "pending",
-      "archive_bucket": "recent"
-    },
-    {
-      "photo_guid": "36B01C7B-11B7-450A-BC83-F2F6CA1B470C",
-      "batch_guid": "F0F5679F-848D-4AAA-B53F-A084D2147F1A",
-      "batch_date_created": "2026-09-26T23:41:51Z",
-      "date_created": "2026-09-26T15:12:57Z",
-      "caption": "",
-      "width": "2305",
-      "height": "1537",
-      "best_derivative": {
-        "key": "2305",
-        "checksum": "018affab1682cdab0fb22dc7d2f3b7faffcf3299d0",
-        "width": 2305,
-        "height": 1537,
-        "file_size": 421447
-      },
-      "partition": "123",
-      "status": "pending",
-      "archive_bucket": "recent"
-    },
-    {
-      "photo_guid": "F73510F1-27D6-4690-B8D1-86AE151A78B2",
-      "batch_guid": "640B740D-6E48-42E9-9C07-7C7C447A20AA",
-      "batch_date_created": "2026-03-29T19:17:36Z",
-      "date_created": "2026-03-29T11:18:41Z",
-      "caption": "",
-      "width": "2305",
-      "height": "1537",
-      "best_derivative": {
-        "key": "2305",
-        "checksum": "01a7df2673a7a6787a60a9cb263556d8f6fa43cad0",
-        "width": 2305,
-        "height": 1537,
-        "file_size": 968885
-      },
-      "partition": "123",
-      "status": "pending",
-      "archive_bucket": "recent"
-    },
-    {
-      "photo_guid": "75D16CE5-5505-44CB-A2DD-7DE971F637AE",
-      "batch_guid": "8718FFF8-010D-4CC3-A33A-6A62F1E1851D",
-      "batch_date_created": "2026-04-04T21:15:03Z",
-      "date_created": "2026-04-04T13:28:27Z",
-      "caption": "",
-      "width": "2305",
-      "height": "1537",
-      "best_derivative": {
-        "key": "2305",
-        "checksum": "01a9b9928b860c8c1e4f7e9179d9292bc75cb3fd70",
-        "width": 2305,
-        "height": 1537,
-        "file_size": 888177
-      },
-      "partition": "123",
-      "status": "pending",
-      "archive_bucket": "recent"
-    },
-    {
-      "photo_guid": "DDF993B5-535A-4E21-B5D8-6380F9E1CB64",
-      "batch_guid": "8718FFF8-010D-4CC3-A33A-6A62F1E1851D",
-      "batch_date_created": "2026-04-04T21:15:03Z",
-      "date_created": "2026-04-04T13:15:45Z",
-      "caption": "",
-      "width": "2305",
+      "width": "2304",
       "height": "1536",
       "best_derivative": {
-        "key": "2305",
-        "checksum": "01f9e1dc46dd8e2ddc213f013916cfe3f1ce738515",
-        "width": 2305,
+        "key": "2304",
+        "checksum": "01a791ac1d6fcdc1e800e7e5c81a272b1568ed2d7a",
+        "width": 2304,
         "height": 1536,
-        "file_size": 1049542
+        "file_size": 781990
       },
       "partition": "123",
       "status": "pending",
       "archive_bucket": "recent"
     },
     {
-      "photo_guid": "66241A77-1055-4709-B625-74FBC3BD67CF",
-      "batch_guid": "2B2ADDC4-548A-4F9E-995F-C60775B22668",
-      "batch_date_created": "2026-05-30T23:29:55Z",
-      "date_created": "2026-05-28T16:33:24Z",
+      "photo_guid": "5ED521B8-9059-40D4-A196-3439087BD316",
+      "batch_guid": "090B4406-BD15-414B-85F6-9A2FB3D8AFBF",
+      "batch_date_created": "2026-10-18T01:24:38Z",
+      "date_created": "2026-10-17T11:10:59Z",
       "caption": "",
       "width": "2305",
-      "height": "1536",
+      "height": "1537",
       "best_derivative": {
         "key": "2305",
-        "checksum": "01e2c77d5b9de8b57e99615a4c2a80463ac2a76844",
+        "checksum": "018250e8626e66dc14edcfd648aca0c478472315f7",
         "width": 2305,
-        "height": 1536,
-        "file_size": 1275657
+        "height": 1537,
+        "file_size": 1457412
       },
       "partition": "123",
       "status": "pending",
       "archive_bucket": "recent"
     },
     {
-      "photo_guid": "4DBD597A-6E19-405B-8620-C286CAF687E8",
+      "photo_guid": "D86EC2B8-AE73-4A80-B42A-9ADD2405C162",
       "batch_guid": "46CABAEA-476A-4250-A397-D315837705B6",
       "batch_date_created": "2026-08-31T13:45:55Z",
-      "date_created": "2026-08-23T12:12:43Z",
+      "date_created": "2026-08-30T11:12:55Z",
+      "caption": "",
+      "width": "1536",
+      "height": "2304",
+      "best_derivative": {
+        "key": "2304",
+        "checksum": "0104ab33450b5a611d8e7ef45693dfac164f9883bc",
+        "width": 1536,
+        "height": 2304,
+        "file_size": 825497
+      },
+      "partition": "123",
+      "status": "pending",
+      "archive_bucket": "recent"
+    },
+    {
+      "photo_guid": "39589195-C058-4148-8312-16CA61E1D828",
+      "batch_guid": "090B4406-BD15-414B-85F6-9A2FB3D8AFBF",
+      "batch_date_created": "2026-10-18T01:24:38Z",
+      "date_created": "2026-10-17T11:12:34Z",
       "caption": "",
       "width": "2305",
       "height": "1537",
       "best_derivative": {
         "key": "2305",
-        "checksum": "0198df55cc7443b2771ecb63d5d9baa198e8c0834b",
+        "checksum": "01a3d93929b2fc7a2685480ca45380b2d6ba94c508",
         "width": 2305,
         "height": 1537,
-        "file_size": 674628
+        "file_size": 1229182
+      },
+      "partition": "123",
+      "status": "pending",
+      "archive_bucket": "recent"
+    },
+    {
+      "photo_guid": "EFC661D1-03AB-46F0-9DB7-0E2CF3C6B8EF",
+      "batch_guid": "FC36FBD9-F785-4190-B5DD-1E036EA2A945",
+      "batch_date_created": "2026-10-25T23:08:43Z",
+      "date_created": "2026-10-25T14:24:54Z",
+      "caption": "",
+      "width": "2304",
+      "height": "1537",
+      "best_derivative": {
+        "key": "2304",
+        "checksum": "01025e19dd6f7a16d01b31838d6bb30248fc1e6059",
+        "width": 2304,
+        "height": 1537,
+        "file_size": 829038
+      },
+      "partition": "123",
+      "status": "pending",
+      "archive_bucket": "recent"
+    },
+    {
+      "photo_guid": "2DFD90E4-3190-43ED-A5DC-0047FF0274F9",
+      "batch_guid": "F0F5679F-848D-4AAA-B53F-A084D2147F1A",
+      "batch_date_created": "2026-09-26T23:41:51Z",
+      "date_created": "2026-09-26T15:11:08Z",
+      "caption": "",
+      "width": "2305",
+      "height": "1537",
+      "best_derivative": {
+        "key": "2305",
+        "checksum": "01da54ceb40fe020309f1b14016dcc3e9866a1792b",
+        "width": 2305,
+        "height": 1537,
+        "file_size": 666220
+      },
+      "partition": "123",
+      "status": "pending",
+      "archive_bucket": "recent"
+    },
+    {
+      "photo_guid": "49F9F5B5-6347-4765-9FC5-BCC1B25ECBD1",
+      "batch_guid": "090B4406-BD15-414B-85F6-9A2FB3D8AFBF",
+      "batch_date_created": "2026-10-18T01:24:38Z",
+      "date_created": "2026-10-17T10:58:57Z",
+      "caption": "",
+      "width": "2305",
+      "height": "1537",
+      "best_derivative": {
+        "key": "2305",
+        "checksum": "0119bf823345983993755463ba646ac8b65cee0ce5",
+        "width": 2305,
+        "height": 1537,
+        "file_size": 383027
+      },
+      "partition": "123",
+      "status": "pending",
+      "archive_bucket": "recent"
+    },
+    {
+      "photo_guid": "0A44384F-072F-47BE-8179-253816EA60D0",
+      "batch_guid": "AAC177A5-5664-464E-A3B4-0EE9384A7D9E",
+      "batch_date_created": "2026-11-03T01:58:20Z",
+      "date_created": "2026-11-01T09:49:53Z",
+      "caption": "",
+      "width": "2304",
+      "height": "1537",
+      "best_derivative": {
+        "key": "2304",
+        "checksum": "01536942b348d45a00839ec2e1edc75a41273e5e83",
+        "width": 2304,
+        "height": 1537,
+        "file_size": 881285
+      },
+      "partition": "123",
+      "status": "pending",
+      "archive_bucket": "recent"
+    },
+    {
+      "photo_guid": "D2A2C0AA-B063-48CE-BF0E-D76B0AEFEA90",
+      "batch_guid": "090B4406-BD15-414B-85F6-9A2FB3D8AFBF",
+      "batch_date_created": "2026-10-18T01:24:38Z",
+      "date_created": "2026-10-17T12:09:57Z",
+      "caption": "",
+      "width": "2305",
+      "height": "1537",
+      "best_derivative": {
+        "key": "2305",
+        "checksum": "01207a09e0b8e31ddce6ebe9c17a0f96e726466795",
+        "width": 2305,
+        "height": 1537,
+        "file_size": 537095
+      },
+      "partition": "123",
+      "status": "pending",
+      "archive_bucket": "recent"
+    },
+    {
+      "photo_guid": "5A0010B2-DE7F-4157-A0B1-D876D96FACD9",
+      "batch_guid": "EB907A14-5835-4265-AB38-21C9732144C6",
+      "batch_date_created": "2026-09-13T20:24:49Z",
+      "date_created": "2026-09-13T12:01:12Z",
+      "caption": "",
+      "width": "2305",
+      "height": "1537",
+      "best_derivative": {
+        "key": "2305",
+        "checksum": "0158a0b62d0ae7cfffdaeb1a08849fb9e4df43bf8a",
+        "width": 2305,
+        "height": 1537,
+        "file_size": 514800
       },
       "partition": "123",
       "status": "pending",
@@ -326,247 +212,361 @@
       "archive_bucket": "recent"
     },
     {
-      "photo_guid": "17467EDC-E534-46E3-89BC-8841DBAC3141",
-      "batch_guid": "AAC177A5-5664-464E-A3B4-0EE9384A7D9E",
-      "batch_date_created": "2026-11-03T01:58:20Z",
-      "date_created": "2026-11-01T09:52:14Z",
-      "caption": "",
-      "width": "2304",
-      "height": "1537",
-      "best_derivative": {
-        "key": "2304",
-        "checksum": "01f64973a0b753a2eef1a20757e3c386725c3b53ab",
-        "width": 2304,
-        "height": 1537,
-        "file_size": 415129
-      },
-      "partition": "123",
-      "status": "pending",
-      "archive_bucket": "recent"
-    },
-    {
-      "photo_guid": "C3B399EB-F567-4AEF-94CF-726C922A1EE4",
-      "batch_guid": "4FC82277-B512-4BF6-81BD-7B7BC400D038",
-      "batch_date_created": "2026-05-30T23:30:09Z",
-      "date_created": "2026-05-28T16:48:51Z",
-      "caption": "",
-      "width": "2305",
-      "height": "1537",
-      "best_derivative": {
-        "key": "2305",
-        "checksum": "01fdea36afba6109fe777e9a63c27b4779bf006a05",
-        "width": 2305,
-        "height": 1537,
-        "file_size": 1037359
-      },
-      "partition": "123",
-      "status": "pending",
-      "archive_bucket": "recent"
-    },
-    {
-      "photo_guid": "85030A40-7285-459C-89EE-4D854C5E53A2",
-      "batch_guid": "090B4406-BD15-414B-85F6-9A2FB3D8AFBF",
-      "batch_date_created": "2026-10-18T01:24:38Z",
-      "date_created": "2026-10-17T11:17:34Z",
-      "caption": "",
-      "width": "2305",
-      "height": "1537",
-      "best_derivative": {
-        "key": "2305",
-        "checksum": "01d30a2729650216e792c5181940a927dd18415af7",
-        "width": 2305,
-        "height": 1537,
-        "file_size": 663240
-      },
-      "partition": "123",
-      "status": "pending",
-      "archive_bucket": "recent"
-    },
-    {
-      "photo_guid": "F3FE073F-21AB-4D61-B9A4-6BB2E71CB561",
-      "batch_guid": "4FC82277-B512-4BF6-81BD-7B7BC400D038",
-      "batch_date_created": "2026-05-30T23:30:09Z",
-      "date_created": "2026-05-28T16:41:32Z",
-      "caption": "",
-      "width": "2305",
-      "height": "1537",
-      "best_derivative": {
-        "key": "2305",
-        "checksum": "01aa9c3ddc3c1962162402504e557985f3ac69d738",
-        "width": 2305,
-        "height": 1537,
-        "file_size": 971442
-      },
-      "partition": "123",
-      "status": "pending",
-      "archive_bucket": "recent"
-    },
-    {
-      "photo_guid": "CA60AF5D-36E7-4EEE-AF1D-E21BBE0F9822",
+      "photo_guid": "0BE4571D-80C0-46DB-A91B-F4898841FF46",
       "batch_guid": "8CA34B68-85D5-4586-BD61-E525D3D5F417",
       "batch_date_created": "2026-03-29T02:59:48Z",
-      "date_created": "2026-03-28T11:56:24Z",
+      "date_created": "2026-03-28T11:29:19Z",
       "caption": "",
       "width": "2305",
       "height": "1537",
       "best_derivative": {
         "key": "2305",
-        "checksum": "01635b4e718824cf8d554161756036dbc9263b6431",
+        "checksum": "012db26c44e22f6f1ca40101e8b43b2dd8ddf2101c",
         "width": 2305,
         "height": 1537,
-        "file_size": 970710
+        "file_size": 539000
       },
       "partition": "123",
       "status": "pending",
       "archive_bucket": "recent"
     },
     {
-      "photo_guid": "6E891414-4A20-4C6B-A45A-9641653AB582",
+      "photo_guid": "C858F94A-6735-448A-AA6D-9442A22BD723",
       "batch_guid": "090B4406-BD15-414B-85F6-9A2FB3D8AFBF",
       "batch_date_created": "2026-10-18T01:24:38Z",
-      "date_created": "2026-10-17T12:55:34Z",
+      "date_created": "2026-10-17T11:06:45Z",
       "caption": "",
       "width": "2305",
       "height": "1537",
       "best_derivative": {
         "key": "2305",
-        "checksum": "018ab197c3af919fb2ec9cf2cf0a9d699c4efbca9c",
+        "checksum": "010cfcda5f9de330010dcc99f966cff60c9baf6e09",
         "width": 2305,
         "height": 1537,
-        "file_size": 415995
+        "file_size": 923661
       },
       "partition": "123",
       "status": "pending",
       "archive_bucket": "recent"
     },
     {
-      "photo_guid": "56645342-990A-49C9-AB27-4073316D8387",
+      "photo_guid": "87F5498B-5AC0-4C57-AF33-C3A010D9A945",
+      "batch_guid": "AAC177A5-5664-464E-A3B4-0EE9384A7D9E",
+      "batch_date_created": "2026-11-03T01:58:20Z",
+      "date_created": "2026-11-01T09:49:55Z",
+      "caption": "",
+      "width": "2304",
+      "height": "1537",
+      "best_derivative": {
+        "key": "2304",
+        "checksum": "019e1b9dd0472cf08726239efe9913dc0845680e47",
+        "width": 2304,
+        "height": 1537,
+        "file_size": 892140
+      },
+      "partition": "123",
+      "status": "pending",
+      "archive_bucket": "recent"
+    },
+    {
+      "photo_guid": "C69B371F-905E-43B4-A0DB-2EEB62B3EB85",
+      "batch_guid": "AAC177A5-5664-464E-A3B4-0EE9384A7D9E",
+      "batch_date_created": "2026-11-03T01:58:20Z",
+      "date_created": "2026-11-01T09:49:55Z",
+      "caption": "",
+      "width": "2304",
+      "height": "1537",
+      "best_derivative": {
+        "key": "2304",
+        "checksum": "010e45881a48f7b97bc08cf6447dcdbd4fb10bba71",
+        "width": 2304,
+        "height": 1537,
+        "file_size": 925166
+      },
+      "partition": "123",
+      "status": "pending",
+      "archive_bucket": "recent"
+    },
+    {
+      "photo_guid": "2F6F3EB0-0D28-4A15-94A7-6510A43D95EB",
+      "batch_guid": "8718FFF8-010D-4CC3-A33A-6A62F1E1851D",
+      "batch_date_created": "2026-04-04T21:15:03Z",
+      "date_created": "2026-04-04T13:16:10Z",
+      "caption": "",
+      "width": "1537",
+      "height": "2305",
+      "best_derivative": {
+        "key": "2305",
+        "checksum": "017f446c33515ccef3daaaacbe7bd9c881f9aae50f",
+        "width": 1537,
+        "height": 2305,
+        "file_size": 619722
+      },
+      "partition": "123",
+      "status": "pending",
+      "archive_bucket": "recent"
+    },
+    {
+      "photo_guid": "F907E1D9-443E-4A07-AA4B-FFB1272F6BAA",
       "batch_guid": "FC36FBD9-F785-4190-B5DD-1E036EA2A945",
       "batch_date_created": "2026-10-25T23:08:43Z",
-      "date_created": "2026-10-25T14:26:12Z",
+      "date_created": "2026-10-25T14:21:00Z",
       "caption": "",
       "width": "2304",
       "height": "1537",
       "best_derivative": {
         "key": "2304",
-        "checksum": "0149b37ba72e62e0a9bae8a224864202353c6ced50",
+        "checksum": "01bd06aa0203b8542b4908310f69694a99739dfca9",
         "width": 2304,
         "height": 1537,
-        "file_size": 391820
+        "file_size": 1229480
       },
       "partition": "123",
       "status": "pending",
       "archive_bucket": "recent"
     },
     {
-      "photo_guid": "81B3DB92-87C7-429D-B76E-2891E0BB0FEA",
-      "batch_guid": "94B44BDA-EB1D-4E0B-B549-6E09CDAB1961",
-      "batch_date_created": "2024-07-01T02:24:29Z",
-      "date_created": "2024-06-30T14:50:47Z",
+      "photo_guid": "B61F0F33-61DC-44C8-8929-FB9016D86329",
+      "batch_guid": "792AC7C0-D68A-4F49-96BD-DD3D86DC1DD1",
+      "batch_date_created": "2026-03-16T12:45:50Z",
+      "date_created": "2026-03-15T13:28:58Z",
       "caption": "",
       "width": "2305",
       "height": "1537",
       "best_derivative": {
         "key": "2305",
-        "checksum": "013a8501a0403229dd6e559f86acd5af088d720fae",
+        "checksum": "011b142c1bc544d065364aabdfaf0337aa0194ee8f",
         "width": 2305,
         "height": 1537,
-        "file_size": 694929
+        "file_size": 1005285
+      },
+      "partition": "123",
+      "status": "pending",
+      "archive_bucket": "recent"
+    },
+    {
+      "photo_guid": "067EC63C-082B-4C65-82A2-C9259C87F363",
+      "batch_guid": "090B4406-BD15-414B-85F6-9A2FB3D8AFBF",
+      "batch_date_created": "2026-10-18T01:24:38Z",
+      "date_created": "2026-10-17T11:27:55Z",
+      "caption": "",
+      "width": "2305",
+      "height": "1537",
+      "best_derivative": {
+        "key": "2305",
+        "checksum": "01008d7960db5247f2546acf452397cb6222f7893f",
+        "width": 2305,
+        "height": 1537,
+        "file_size": 1339777
+      },
+      "partition": "123",
+      "status": "pending",
+      "archive_bucket": "recent"
+    },
+    {
+      "photo_guid": "FE905BC8-9982-44EF-8061-0BBC841D1B04",
+      "batch_guid": "090B4406-BD15-414B-85F6-9A2FB3D8AFBF",
+      "batch_date_created": "2026-10-18T01:24:38Z",
+      "date_created": "2026-10-17T11:17:08Z",
+      "caption": "",
+      "width": "2305",
+      "height": "1537",
+      "best_derivative": {
+        "key": "2305",
+        "checksum": "01bd8998c93df0fdb4dfe6b8f9d3849baa63fa936b",
+        "width": 2305,
+        "height": 1537,
+        "file_size": 563448
+      },
+      "partition": "123",
+      "status": "pending",
+      "archive_bucket": "recent"
+    },
+    {
+      "photo_guid": "011A7140-18A6-4939-8939-CF70F2DD0222",
+      "batch_guid": "090B4406-BD15-414B-85F6-9A2FB3D8AFBF",
+      "batch_date_created": "2026-10-18T01:24:38Z",
+      "date_created": "2026-10-17T11:12:31Z",
+      "caption": "",
+      "width": "2305",
+      "height": "1537",
+      "best_derivative": {
+        "key": "2305",
+        "checksum": "014b591a438fb83fd6805e06df5fff68b42884ac38",
+        "width": 2305,
+        "height": 1537,
+        "file_size": 428371
+      },
+      "partition": "123",
+      "status": "pending",
+      "archive_bucket": "recent"
+    },
+    {
+      "photo_guid": "5DC1E76D-ECB8-4A3B-930D-E822DD1D8E19",
+      "batch_guid": "F0F5679F-848D-4AAA-B53F-A084D2147F1A",
+      "batch_date_created": "2026-09-26T23:41:51Z",
+      "date_created": "2026-09-26T14:19:11Z",
+      "caption": "",
+      "width": "2305",
+      "height": "1537",
+      "best_derivative": {
+        "key": "2305",
+        "checksum": "014ceeae920f547bf7ee08f2ae2975014949f3f208",
+        "width": 2305,
+        "height": 1537,
+        "file_size": 890061
+      },
+      "partition": "123",
+      "status": "pending",
+      "archive_bucket": "recent"
+    },
+    {
+      "photo_guid": "865D88DB-57A9-47A8-87FB-DF50AF87154E",
+      "batch_guid": "AAC177A5-5664-464E-A3B4-0EE9384A7D9E",
+      "batch_date_created": "2026-11-03T01:58:20Z",
+      "date_created": "2026-11-01T09:51:52Z",
+      "caption": "",
+      "width": "2304",
+      "height": "1537",
+      "best_derivative": {
+        "key": "2304",
+        "checksum": "011c79cf73930b8c3fc7912b55b54d557829a2611d",
+        "width": 2304,
+        "height": 1537,
+        "file_size": 348348
+      },
+      "partition": "123",
+      "status": "pending",
+      "archive_bucket": "recent"
+    },
+    {
+      "photo_guid": "745AA4A2-8F2D-4363-BC00-0E485FA7485E",
+      "batch_guid": "090B4406-BD15-414B-85F6-9A2FB3D8AFBF",
+      "batch_date_created": "2026-10-18T01:24:38Z",
+      "date_created": "2026-10-17T11:12:31Z",
+      "caption": "",
+      "width": "2305",
+      "height": "1536",
+      "best_derivative": {
+        "key": "2305",
+        "checksum": "014929ef2ccdf7356dca8e1ddcfd3f5b074aa61a78",
+        "width": 2305,
+        "height": 1536,
+        "file_size": 592873
+      },
+      "partition": "123",
+      "status": "pending",
+      "archive_bucket": "recent"
+    },
+    {
+      "photo_guid": "521A7952-B71F-4BA6-9C7C-D5D178A99606",
+      "batch_guid": "94B44BDA-EB1D-4E0B-B549-6E09CDAB1961",
+      "batch_date_created": "2024-07-01T02:24:29Z",
+      "date_created": "2024-06-30T16:32:15Z",
+      "caption": "",
+      "width": "2305",
+      "height": "1537",
+      "best_derivative": {
+        "key": "2305",
+        "checksum": "0139ea80170984125308ca1e30351b0ffb270523da",
+        "width": 2305,
+        "height": 1537,
+        "file_size": 663140
       },
       "partition": "123",
       "status": "pending",
       "archive_bucket": "historical"
     },
     {
-      "photo_guid": "1AD3DC30-F177-41D8-8C5D-058B233B0905",
-      "batch_guid": "9CAD3F02-B69C-4043-9350-CEB4858B34DE",
-      "batch_date_created": "2021-08-14T03:30:01Z",
-      "date_created": "2017-04-16T19:27:12Z",
+      "photo_guid": "F55538CA-9663-4741-B4E7-898DB4EFCF37",
+      "batch_guid": "7428DBEC-145C-4CB7-B459-6E2F93511AB9",
+      "batch_date_created": "2021-08-14T03:28:06Z",
+      "date_created": "2016-04-08T17:33:07Z",
       "caption": "",
       "width": "2304",
       "height": "1536",
       "best_derivative": {
         "key": "2304",
-        "checksum": "0135db902c1d4deedb0b76e7c663bc921abead567b",
+        "checksum": "0110bf3eefd3981e31d0fe06db7bb6bdda726319cd",
         "width": 2304,
         "height": 1536,
-        "file_size": 512653
+        "file_size": 419335
       },
       "partition": "123",
       "status": "pending",
       "archive_bucket": "historical"
     },
     {
-      "photo_guid": "BD152419-7ECF-4433-8EA3-4310AA3C8A94",
-      "batch_guid": "84968D06-FBFD-4785-AA8F-CD157BD8315B",
-      "batch_date_created": "2021-08-15T03:59:18Z",
-      "date_created": "2021-08-14T19:26:55Z",
+      "photo_guid": "99616A3A-5536-4648-B2CC-5F86E228CE1F",
+      "batch_guid": "59D0147E-D3A0-4BDD-ABAD-C6F6D02B9673",
+      "batch_date_created": "2024-08-10T02:58:59Z",
+      "date_created": "2024-08-09T16:40:36Z",
       "caption": "",
       "width": "2305",
+      "height": "1537",
+      "best_derivative": {
+        "key": "2305",
+        "checksum": "01b00202042b58c69fb2d2b7a1a488343804c58d76",
+        "width": 2305,
+        "height": 1537,
+        "file_size": 412181
+      },
+      "partition": "123",
+      "status": "pending",
+      "archive_bucket": "historical"
+    },
+    {
+      "photo_guid": "17F7CE37-A6D6-4F3A-A1EC-15F900B9AE9C",
+      "batch_guid": "FC1CAEBB-CE69-43D4-A9C4-6A5411D2ADB5",
+      "batch_date_created": "2021-08-14T03:38:16Z",
+      "date_created": "2021-08-13T22:00:00Z",
+      "caption": "",
+      "width": "2304",
       "height": "1536",
       "best_derivative": {
-        "key": "2305",
-        "checksum": "01154b5f1cf7949973ae1a2ea86ce0dac8fc16e564",
-        "width": 2305,
+        "key": "2304",
+        "checksum": "018b678af25ca0f36baa4c4d14b18ca9c9e0641fe2",
+        "width": 2304,
         "height": 1536,
-        "file_size": 911663
+        "file_size": 934963
       },
       "partition": "123",
       "status": "pending",
       "archive_bucket": "historical"
     },
     {
-      "photo_guid": "EEEB97EF-F57C-404A-ACC2-5BC7E8240B4E",
-      "batch_guid": "40182954-BDFA-4E43-8A53-DAFDBC351A06",
-      "batch_date_created": "2024-08-17T02:47:30Z",
-      "date_created": "2024-08-16T13:43:50Z",
+      "photo_guid": "A0F511A3-78B9-4C24-B8D8-994EFF1B425D",
+      "batch_guid": "8CD5DC07-D692-415D-B185-B8C51F9F3D6D",
+      "batch_date_created": "2022-11-19T03:19:13Z",
+      "date_created": "2022-11-18T17:19:46Z",
       "caption": "",
-      "width": "2305",
+      "width": "2304",
       "height": "1537",
       "best_derivative": {
-        "key": "2305",
-        "checksum": "0195f0003c1160b8e193a66c80e1f352971dd3946e",
-        "width": 2305,
+        "key": "2304",
+        "checksum": "01cf0e9cd61deadd01fab7dcbabd4ea00fbc148752",
+        "width": 2304,
         "height": 1537,
-        "file_size": 451840
+        "file_size": 625068
       },
       "partition": "123",
       "status": "pending",
       "archive_bucket": "historical"
     },
     {
-      "photo_guid": "35B57139-BC9F-48AF-B5E0-FB861A01466C",
-      "batch_guid": "66E68449-41C3-45C2-B3F9-73ABDC547279",
-      "batch_date_created": "2024-07-01T02:23:31Z",
-      "date_created": "2024-06-29T12:14:58Z",
+      "photo_guid": "4F24927B-834C-41DF-9AE1-74C0A8E780E2",
+      "batch_guid": "E6AB8840-A806-4480-A857-044044E727AC",
+      "batch_date_created": "2021-08-14T03:33:58Z",
+      "date_created": "2019-04-06T18:26:54Z",
       "caption": "",
-      "width": "2305",
-      "height": "1537",
+      "width": "2000",
+      "height": "1333",
       "best_derivative": {
-        "key": "2305",
-        "checksum": "0120f20548d1a13713501c4144c3692ae80757a688",
-        "width": 2305,
-        "height": 1537,
-        "file_size": 962562
-      },
-      "partition": "123",
-      "status": "pending",
-      "archive_bucket": "historical"
-    },
-    {
-      "photo_guid": "0BD23EDE-6AEC-4CCD-8152-2203A97CBF3E",
-      "batch_guid": "451F259E-E408-4D56-9959-3CBC6F337D26",
-      "batch_date_created": "2021-08-14T03:31:09Z",
-      "date_created": "2021-07-31T22:12:32Z",
-      "caption": "",
-      "width": "2300",
-      "height": "1533",
-      "best_derivative": {
-        "key": "2300",
-        "checksum": "013736afedeb657339142ddf32c1c8946fc2d248a0",
-        "width": 2300,
-        "height": 1533,
-        "file_size": 628770
+        "key": "2000",
+        "checksum": "016e1b7f457596c7e4901dcbc9d5de5bd17e6db034",
+        "width": 2000,
+        "height": 1333,
+        "file_size": 758305
       },
       "partition": "123",
       "status": "pending",
